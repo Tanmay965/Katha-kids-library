@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Modak&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Varela+Round&display=swap');
+
+
+/* General Page Styling */
+body {
+    font-family: 'Varela Round', sans-serif;
+    background:  linear-gradient(160deg, #803cbe, #ff009d, #EA7F63);
+    
+
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Checkout Container */
+.checkout-container {
+    background: white;
+    width: 90%;
+    max-width: 420px;
+    padding: 10px 20px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Checkout Heading */
+.checkout-container h2 {
+    font-family: 'Bubblegum Sans', sans-serif;
+    font-size: 2.2rem;
+    color: #FF006E;
+    margin-bottom: 10px;
+    margin-top: 1px;
+    text-shadow: 2px 2px 0 #FED700;
+}
+
+/* Book Details */
+.book-details {
+    background:#21B0FE ;
+    padding: 2px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #333;
+    box-shadow: inset 3px 3px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 10px;
+}
+
+/* Form Group */
+.form-group {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    color: #444;
+    font-size: 1rem;
+}
+
+/* Input Fields */
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid  #FF006E ;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.9);
+    transition: 0.3s;
+    box-sizing: border-box;
+    font-family: 'Varela Round', sans-serif;
+}
+
+/* Focus Effect */
+input:focus, textarea:focus, select:focus {
+    border-color: #FF006E;
+    box-shadow: 0px 0px 10px rgba(255, 0, 110, 0.3);
+}
+
+/* Textarea */
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+/* Payment Method Dropdown */
+select {
+    cursor: pointer;
+}
+
+/* Buy Button */
+.buy-btn {
+    background:  #21B0FE;
+    color: white;
+    padding: 12px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 10px;
+    font-family: 'Varela Round', sans-serif;
+}
+
+.buy-btn:hover {
+    background: #ff006e;
+    color: black;
+    transform: translateY(-3px);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Book Name Styling */
+.book-details b {
+    font-size: 1.3rem;
+    color: #21B0FE;
+}
+
+/* Price Styling */
+.book-details p {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* Payment Options Container */
+.payment-options {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+/* Payment Buttons */
+.payment-btn {
+    flex: 1;
+    padding: 12px;
+    font-size: 1rem;
+    border: 2px solid #ff006e;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    font-family: 'Varela Round', sans-serif;
+    background: white;
+    color: #444;
+}
+
+/* Selected Button */
+.payment-btn.selected {
+    background: #ff006e;
+    color: white;
+    border-color: #ff006e;
+    box-shadow: 0px 0px 10px rgba(255, 0, 110, 0.3);
+}
+
+/* Hover Effect */
+.payment-btn:hover {
+    background: #ff006e;
+    color: white;
+}
